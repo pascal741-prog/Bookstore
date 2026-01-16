@@ -1,7 +1,23 @@
-* {
-    scroll-behavior: smooth;
-    margin: 0;
-    padding: 0;
-    background-color: rgb(39, 39, 39);
-    color: white;
+header {
+    width: 100%;
+    height: 54px;
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 54px;
+}
+header > img, span{
+    background-color: transparent;
+}
+header > img{
+    border: 1px solid transparent;
+    border-radius: 50%;
+    background-color: aqua;
+}
+
+main {
+    max-width: 1920px;
+    background-color: beige;
+    flex: 1;
 }
